@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 710" font-family="Arial, sans-serif">
+  <rect width="800" height="710" rx="15" fill="#f8fafc"/>
+
+  <text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#172b4d">Lab 01 - EC2 com Terraform</text>
+
+  <rect x="240" y="52" width="320" height="70" rx="10" fill="#ffffff" stroke="#64748b"/>
+  <text x="400" y="79" text-anchor="middle" font-size="17" font-weight="bold" fill="#334155">Mac / Terminal</text>
+  <text x="400" y="102" text-anchor="middle" font-size="14" fill="#475569">Terraform | AWS CLI | SSH</text>
+
+  <rect x="35" y="152" width="730" height="520" rx="15" fill="#fffaf0" stroke="#d97706" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="55" y="178" font-size="17" font-weight="bold" fill="#b45309">AWS Cloud - us-west-2</text>
+
+  <path d="M400 122 V200" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="280" y="200" width="240" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="400" y="230" text-anchor="middle" font-size="16" font-weight="bold" fill="#5b21b6">Internet Gateway</text>
+
+  <rect x="65" y="270" width="670" height="380" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="85" y="294" font-size="17" font-weight="bold" fill="#15803d">Default VPC</text>
+
+  <rect x="90" y="310" width="620" height="320" rx="10" fill="#ffffff" stroke="#86efac"/>
+  <text x="110" y="334" font-size="15" fill="#15803d">Sub-rede publica padrao</text>
+
+  <path d="M400 250 V395" stroke="#64748b" stroke-width="2"/>
+  <text x="415" y="265" font-size="13" fill="#475569">SSH - TCP 22</text>
+
+  <rect x="120" y="350" width="560" height="260" rx="10" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400" y="376" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Security Group - IPv4 autorizado /32</text>
+
+  <rect x="190" y="395" width="420" height="100" rx="10" fill="#ffedd5" stroke="#ea580c"/>
+  <text x="400" y="423" text-anchor="middle" font-size="20" font-weight="bold" fill="#c2410c">Amazon EC2</text>
+  <text x="400" y="450" text-anchor="middle" font-size="16" fill="#334155">Ubuntu 26.04 LTS | t3.micro</text>
+  <text x="400" y="475" text-anchor="middle" font-size="14" fill="#334155">IMDSv2 obrigatorio | Chave SSH configuravel</text>
+
+  <path d="M400 495 V520" stroke="#64748b" stroke-width="2"/>
+
+  <rect x="250" y="520" width="300" height="65" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="400" y="546" text-anchor="middle" font-size="17" font-weight="bold" fill="#1d4ed8">Amazon EBS</text>
+  <text x="400" y="568" text-anchor="middle" font-size="14" fill="#334155">8 GiB | gp3 | Criptografado</text>
+
+  <text x="400" y="695" text-anchor="middle" font-size="13" fill="#64748b">Arquitetura conceitual - Projeto de estudos em Cloud e DevOps</text>
+</svg>

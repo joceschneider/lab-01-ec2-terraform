@@ -1,0 +1,46 @@
+name: Terraform CI - Lab 01 EC2
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  TF_IN_AUTOMATION: "true"
+  TF_INPUT: "false"
+
+jobs:
+  validar-terraform:
+    name: Validar infraestrutura Terraform
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout do repositorio
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Instalar Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "1.16.5"
+
+      - name: Verificar versao
+        run: terraform version
+
+      - name: Verificar formatacao
+        run: terraform fmt -check -recursive -diff
+
+      - name: Inicializar Terraform
+        run: terraform init -backend=false -input=false -lockfile=readonly
+
+      - name: Validar configuracao
+        run: terraform validate -no-color
