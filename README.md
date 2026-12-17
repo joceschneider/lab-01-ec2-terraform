@@ -1,5 +1,7 @@
 # Lab 01 — Provisionamento de EC2 com Terraform
 
+[Acessar demonstracao interativa - GitHub Pages](https://joceschneider.github.io/lab-01-ec2-terraform/)
+
 ## Visão geral da versão aprimorada
 
 Projeto prático de infraestrutura como código utilizando
