@@ -279,6 +279,26 @@ A pipeline foi executada com sucesso em
 
 A execução original foi registrada no repositório privado da Escola da Nuvem.
 
+### Validação da versão aprimorada — GitHub Actions
+
+| Verificação | Resultado |
+|---|---|
+| CI privado | Sucesso |
+| Commit privado | 124920b |
+| Duração | 24 segundos |
+| CI público | Sucesso |
+| Commit público | f1c33f8 |
+| Duração | 21 segundos |
+| Branch | main |
+| Novo provisionamento AWS | Não realizado |
+
+![GitHub Actions aprovado](evidencias/01-github-actions-ci-lab01.png)
+
+[Consultar GitHub Actions público](https://github.com/joceschneider/lab-01-ec2-terraform/actions)
+
+A versão aprimorada foi validada localmente e nos
+pipelines dos dois repositórios, sem novo provisionamento.
+
 ## Aprendizados
 
 - Provisionamento de infraestrutura como código
