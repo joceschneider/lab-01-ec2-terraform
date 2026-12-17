@@ -255,6 +255,33 @@ A regra de acesso SSH permitia a conexão
 somente a partir de um endereço IPv4 /32
 autorizado.
 
+### Cloud Security e boas práticas de DevSecOps
+
+A infraestrutura contempla diferentes camadas de segurança,
+aplicando boas práticas de proteção de recursos, controle
+de acesso e gerenciamento de informações sensíveis.
+
+| Recurso | O que protege |
+|---|---|
+| Security Group | Controla o tráfego de rede da instância. |
+| IPv4 /32 | Restringe o acesso SSH a um único endereço IPv4 autorizado. |
+| Par de chaves SSH | Autenticação segura de acesso ao servidor. |
+| IMDSv2 | Protege o acesso aos metadados da instância por meio de tokens de sessão. |
+| EBS criptografado | Protege os dados armazenados no volume. |
+| AWS KMS | Gerenciamento das chaves utilizadas na criptografia do EBS. |
+| `.gitignore` | Reduz o risco de versionamento acidental de arquivos sensíveis. |
+| GitHub Actions | Automatiza as verificações de formatação e validade do código Terraform. |
+| Permissões mínimas no CI | Limita as permissões concedidas ao workflow. |
+| Terraform Lock File | Preserva as versões selecionadas e os checksums dos providers. |
+
+Essas configurações contribuem para a aplicação de boas
+práticas de **Cloud Security**, **DevSecOps**, princípio
+do menor privilégio e **Security by Design**.
+
+O gitignore não substitui a auditoria de credenciais.
+A validação estática do Terraform também não equivale
+a uma análise completa de vulnerabilidades.
+
 ## Automação com GitHub Actions
 
 O projeto possui uma pipeline de integração
